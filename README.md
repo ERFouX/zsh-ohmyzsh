@@ -156,12 +156,15 @@ vim ~/.zshrc
 73  │ plugins=(git sudo web-search colored-man-pages)
 ```
 
-* سپس فایل را سیو کنید (در ویم `wq:`) و یکبار ترمینال خود را ببندید و مجددا باز کنید تا shell‌ مجدد باز  شود و تغییرات اعمال گردد.
+* سپس فایل را سیو کنید (در ویم `wq:`) و یکبار ترمینال خود را ببندید و مجددا باز کنید و یا دستور زیر رو وارد کنید تا shell مجدد باز  شود و تغییرات اعمال گردد.
+```bash
+source ~/.zshrc
+```
 
 ---
 #### افزودن Aliases 
 
-به طور خلاصه alias به شما این امکان را می‌دهد تا با وارد کردن یک کلمه(منظور alias تعریف شده است)، گروهی از را وارد کنید.
+به طور خلاصه alias به شما این امکان را می‌دهد تا با وارد کردن یک کلمه(منظور alias تعریف شده است)، گروهی از دستورات را وارد کنید.
 
 برای مثال تنها با وارد کردن ohmyzsh به دایرکتوری `~/.oh-my-zsh` بروید. (این مورد به صورت پیشفرض در .zshrc شما قرار دارد کافیست آن را از حالت کامنت خارج کنید)
 
@@ -174,30 +177,30 @@ vim ~/.zshrc
 سپس به خط زیر بروید :
 ```bash
 102  │ # Example aliases  
-103  │ # alias zshconfig="mate ~/.zshrc"  
-104  │ # alias ohmyzsh="mate ~/.oh-my-zsh"
+103  │ # alias zshconfig="nano ~/.zshrc"  
+104  │ # alias ohmyzsh="cd ~/.oh-my-zsh"
 ```
 
 کافیست در این قسمت مطابق مثال موجود alias خود را بنویسید (ترتیب تعریف اهمیتی ندارد و همچنین شما میتوانید در هر کجای فایل که مایل هستید alias خود را تعریف کنید اما در این مثال این بخش را که OhMyZsh کامنت گذاری کرده است را انتخاب می‌کنیم)
 ```bash
 102   │ # Example aliases  
-103   │ # alias zshconfig="mate ~/.zshrc"  
-104   │ # alias ohmyzsh="mate ~/.oh-my-zsh" 
+103   │ # alias zshconfig="nano ~/.zshrc"  
+104   │ # alias ohmyzsh="cd ~/.oh-my-zsh" 
 105   │ alias myalias="command"
 ```
 
 مثال :
 ```bash
 102   │ # Example aliases  
-103   │ # alias zshconfig="mate ~/.zshrc"  
-104   │ # alias ohmyzsh="mate ~/.oh-my-zsh" 
+103   │ # alias zshconfig="nano ~/.zshrc"  
+104   │ # alias ohmyzsh="cd ~/.oh-my-zsh" 
 105   │ alias xampp-start="sudo /opt/lampp/xampp start"
 106   | alias xampp-stop="sudo /opt/lampp/xampp stop"
 ```
 
 * سپس فایل را سیو کنید (در ویم `wq:`) و یکبار ترمینال خود را ببندید و مجددا باز کنید تا shell‌ مجدد باز  شود و تغییرات اعمال گردد.
 
-**نکته:** با استفاده از دستور `alias` میتوانید لیست تمام نامهای تعریف شده (Aliases) را مشاهده کنید.
+**نکته:** با استفاده از دستور `alias` میتوانید لیست تمام نام های تعریف شده (Aliases) را مشاهده کنید.
 
 --- 
 با مطالعه فایل .zsh‌rc‌ (کامنت های این فایل حاوی چندین مثال است) موارد بیشتری را کشف خواهید کرد.
